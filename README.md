@@ -1,7 +1,3 @@
-Hello 
-**Pan okonski** is a ✨ _special_ ✨ man because its `README.md` (this file) appears on your okonski profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on okonski007
 - 🌱 I’m currently learning okonski007
